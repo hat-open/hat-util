@@ -1,6 +1,7 @@
 
 type Fn<TArg, TResult> = (x: TArg) => TResult;
 
+/* eslint-disable @stylistic/indent */
 type Chain<TArg, TFns> =
     TFns extends [] ?
         [] :
@@ -9,7 +10,9 @@ type Chain<TArg, TFns> =
     TFns extends [Fn<TArg, infer TResult>, ...infer TRest] ?
         [Fn<TArg, TResult>, ...Chain<TResult, TRest>] :
     never;
+/* eslint-enable @stylistic/indent */
 
+/* eslint-disable @stylistic/indent */
 type Result<TArg, TFns> =
     TFns extends [] ?
         TArg :
@@ -18,6 +21,7 @@ type Result<TArg, TFns> =
     TFns extends [Fn<TArg, infer TResult>, ...infer TRest] ?
         Result<TResult, TRest> :
     never;
+/* eslint-enable @stylistic/indent */
 
 
 /**

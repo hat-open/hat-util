@@ -29,6 +29,7 @@ export type Curried4<T1, T2, T3, T4, TResult> = {
     (x1: T1, x2: T2, x3: T3, x4: T4): TResult;
 };
 
+/* eslint-disable @stylistic/indent */
 export type Curried<TArgs, TResult> =
     TArgs extends [] ?
         Curried0<TResult> :
@@ -41,7 +42,7 @@ export type Curried<TArgs, TResult> =
     TArgs extends [any, any, any, any] ?
         Curried4<TArgs[0], TArgs[1], TArgs[2], TArgs[3], TResult> :
     (...args: any[]) => any;
-
+/* eslint-enable @stylistic/indent */
 
 /**
  * Curry function with fixed arguments lenth

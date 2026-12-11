@@ -2,9 +2,8 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^8.39.0",
-    "@typescript-eslint/parser": "^8.39.0",
-    "eslint": "^8.57.1",
+    "@hat-open/doit": "^0.17.3",
+    "eslint": "^10.17.0",
     "jest": "^30.0.5",
     "jest-environment-jsdom": "^30.0.5",
     "ts-jest": "^29.4.1",

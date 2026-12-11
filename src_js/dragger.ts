@@ -10,7 +10,7 @@ type Dragger = {
     initX: number,
     initY: number,
     moveHandler: DraggerMoveHandler;
-}
+};
 
 
 const draggers: Dragger[] = [];
